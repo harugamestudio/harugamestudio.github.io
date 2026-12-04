@@ -4,6 +4,14 @@ const NEWS = {
   {
    "source": "patreon",
    "project": "Patreon",
+   "title": "Magic Cleanup v0.1.0: public release tomorrow, December 5! ✨",
+   "link": "https://www.patreon.com/ruslanharu/posts/magic-cleanup-v0-177216273",
+   "date": "2026-12-04T07:43:46.000+00:00",
+   "summary": ""
+  },
+  {
+   "source": "patreon",
+   "project": "Patreon",
    "title": "Magic Cleanup: testing v0.1.0 before the public release",
    "link": "https://www.patreon.com/ruslanharu/posts/magic-cleanup-v0-176629343",
    "date": "2026-11-28T15:09:47.000+00:00",
@@ -151,14 +159,6 @@ const NEWS = {
    "title": "🔥 GOREGASM 0.7 Release",
    "link": "https://www.patreon.com/ruslanharu/posts/goregasm-0-7-162220302",
    "date": "2026-06-27T11:00:57.000+00:00",
-   "summary": ""
-  },
-  {
-   "source": "patreon",
-   "project": "Patreon",
-   "title": "📸 What Else Is Coming in 0.7?",
-   "link": "https://www.patreon.com/ruslanharu/posts/what-else-is-in-161232792",
-   "date": "2026-06-16T10:42:03.000+00:00",
    "summary": ""
   },
   {
