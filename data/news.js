@@ -4,6 +4,22 @@ const NEWS = {
   {
    "source": "patreon",
    "project": "Patreon",
+   "title": "Magic Cleanup v0.1.0 is out! ✨",
+   "link": "https://www.patreon.com/ruslanharu/posts/magic-cleanup-v0-177339365",
+   "date": "2026-12-05T14:34:14.000+00:00",
+   "summary": ""
+  },
+  {
+   "source": "itch",
+   "project": "Magic Cleanup",
+   "title": "Magic Cleanup 0.1.0 is out ✦",
+   "link": "https://ruslanharu.itch.io/magic-cleanup/devlog/1834129/magic-cleanup-010-is-out-",
+   "date": "2026-12-05T14:24:13+00:00",
+   "summary": "The portal is open. Magic Cleanup — an adult first-person cleaning game with card collecting and a slow-burn romance — is now free to download on Windows and Linux . What's in 0.1.0 The hub — a..."
+  },
+  {
+   "source": "patreon",
+   "project": "Patreon",
    "title": "Magic Cleanup v0.1.0: public release tomorrow, December 5! ✨",
    "link": "https://www.patreon.com/ruslanharu/posts/magic-cleanup-v0-177216273",
    "date": "2026-12-04T07:43:46.000+00:00",
@@ -152,14 +168,6 @@ const NEWS = {
    "link": "https://ruslanharu.itch.io/goregasm/devlog/1565995/-goregasm-07-alpha-testing-patreon",
    "date": "2026-06-27T11:05:45+00:00",
    "summary": "Patreon Alpha Build Alpha testing for GOREGASM 0.7 is now currently in progress on Patreon 💜 This means early builds of the upcoming update are being tested by supporters before the public release..."
-  },
-  {
-   "source": "patreon",
-   "project": "Patreon",
-   "title": "🔥 GOREGASM 0.7 Release",
-   "link": "https://www.patreon.com/ruslanharu/posts/goregasm-0-7-162220302",
-   "date": "2026-06-27T11:00:57.000+00:00",
-   "summary": ""
   },
   {
    "source": "itch",
