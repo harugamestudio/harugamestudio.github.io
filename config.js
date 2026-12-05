@@ -35,7 +35,8 @@ const SITE = {
     count: 6,                       // how many news to show on the home page
     feeds: [
       { project: "Sacred Lust", url: "https://ruslanharu.itch.io/sacred-lust/devlog.rss" },
-      { project: "GOREGASM",    url: "https://ruslanharu.itch.io/goregasm/devlog.rss" }
+      { project: "GOREGASM",    url: "https://ruslanharu.itch.io/goregasm/devlog.rss" },
+      { project: "Magic Cleanup", url: "https://ruslanharu.itch.io/magic-cleanup/devlog.rss" }
     ],
     /* Patreon posts are added automatically (titles only) when the
        PATREON_TOKEN secret is set on GitHub — see README.md.
@@ -240,32 +241,63 @@ const PROJECTS = [
     id: "magic-cleanup",
     title: "Magic Cleanup",
     type: "Game",
-    available: false,
+    available: true,
     lockedText: "Coming Soon",
     cover: "assets/covers/magic-cleanup.jpg",
-    status: "In Development",
+    status: "Early Access",
     age: "SFW/NSFW",
     version: "v0.1.0",
-    description: "Short description of Magic Cleanup.",
-    tags: ["Casual", "Magic"],
+    description: "Cozy gothic first-person cleaning game with card collecting and a slow-burn romance with a spirit who never leaves. Switchable SFW / NSFW modes.",
+    tags: ["Cozy", "Dating Sim", "Cards"],
     downloads: [
       {
         platform: "windows",
         label: "Download for Windows",
         mirrors: [
-          { name: "itch.io",      url: "https://ruslanharu.itch.io/magic-cleanup" },
-          { name: "Google Drive", url: "https://drive.google.com/your-link" }
+          { name: "itch.io", url: "https://ruslanharu.itch.io/magic-cleanup" }
         ]
       },
       {
         platform: "linux",
         label: "Download for Linux",
-        command: "curl -fsSL https://raw.githubusercontent.com/harugamestudio/magic-cleanup/main/install.sh | bash",
         mirrors: [
-          { name: "GitHub", url: "https://github.com/harugamestudio/magic-cleanup" }
+          { name: "itch.io", url: "https://ruslanharu.itch.io/magic-cleanup" }
         ]
       }
-    ]
+    ],
+    page: {
+      itch: "https://ruslanharu.itch.io/magic-cleanup",
+      banner: "https://img.itch.zone/aW1nLzMzMzM0NTcwLnBuZw==/original/yIu8fU.png",
+      about: [
+        "Between the worlds stands a quiet hub, a portal, and a spirit who never leaves.",
+        "Magic Cleanup is an adult first-person cleaning game with card collecting and a slow-burn romance — set in a gothic world of candlelight, ghosts and old magic. Pick a place from the magic book, step through the portal, scrub away the grime of forgotten rooms — then come home to her."
+      ],
+      features: [
+        ["Clean", "Wax, ink, wine, glowing slime and old blood lift away under your magic brush. Turn clutter into coins for upgrades; your wisp shows you the last stain."],
+        ["Collect", "200+ enchanted cards across five rarities with living gothic frames. Transmute ectoplasm at the altar and complete collections for permanent bonuses."],
+        ["Fall in Love", "A spirit who doesn't remember her name. 22+ conversations, gifts, costumes and a mirror shard where she messages you while you work."],
+        ["SFW / NSFW Modes", "Switch any time from the menu — progress stays the same. SFW mode is safe for streaming."],
+        ["Also", "Your own music on the in-game vinyl player, automatic save backups, full settings and key rebinding."]
+      ],
+      trailer: "",
+      info: [
+        ["Genre", "Simulation, Dating Sim"],
+        ["Made with", "Unity"],
+        ["Session", "Days or more"],
+        ["Languages", "EN, DE, ES, IT, JA, PL, ZH"],
+        ["Input", "Keyboard, Mouse"]
+      ],
+      requirements: {
+        OS: "Windows 10 or Linux (64-bit)",
+        RAM: "8 GB (16 GB recommended)",
+        GPU: "GTX 1050 Ti / RX 570 (GTX 1660 / RTX 2060 recommended)",
+        Storage: "3 GB"
+      },
+      warning: "18+ only. Nudity and sexual content between adult characters in NSFW mode (can be hidden with SFW mode), mild horror imagery. Early development — expect bugs and changes.",
+      changelog: [
+        { version: "0.1.0", date: "2026-12-05", notes: "First public release on itch.io — Windows & Linux." }
+      ]
+    }
   }
 
   ,{
