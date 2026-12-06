@@ -2,6 +2,22 @@
 const NEWS = {
  "items": [
   {
+   "source": "itch",
+   "project": "Magic Cleanup",
+   "title": "Vote for the next location! ⛏️⛽⛪",
+   "link": "https://ruslanharu.itch.io/magic-cleanup/devlog/1836074/vote-for-the-next-location-",
+   "date": "2026-12-06T06:18:29+00:00",
+   "summary": "Vote for the next location! 🗳️ Hi everyone, and thank you for playing Magic Cleanup 0.1.0! 💜 It's time to pick the next location , and I want you to decide. The portal can take you between wor..."
+  },
+  {
+   "source": "patreon",
+   "project": "Patreon",
+   "title": "🗳️ Vote: where should the portal take you next?",
+   "link": "https://www.patreon.com/ruslanharu/posts/vote-where-take-177400060",
+   "date": "2026-12-06T06:10:44.000+00:00",
+   "summary": ""
+  },
+  {
    "source": "patreon",
    "project": "Patreon",
    "title": "Magic Cleanup v0.1.0 is out! ✨",
@@ -127,14 +143,6 @@ const NEWS = {
    "title": "...Jane's Fear...",
    "link": "https://www.patreon.com/ruslanharu/posts/janes-fear-164655397",
    "date": "2026-07-23T17:37:22.000+00:00",
-   "summary": ""
-  },
-  {
-   "source": "patreon",
-   "project": "Patreon",
-   "title": "📸 Screenshot Contest!",
-   "link": "https://www.patreon.com/ruslanharu/posts/screenshot-164195445",
-   "date": "2026-07-18T18:24:27.000+00:00",
    "summary": ""
   },
   {
