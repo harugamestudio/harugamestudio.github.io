@@ -2,6 +2,30 @@
 const NEWS = {
  "items": [
   {
+   "source": "itch",
+   "project": "Magic Cleanup",
+   "title": "🗳️ Magic Cleanup: Poll Results Are In!",
+   "link": "https://ruslanharu.itch.io/magic-cleanup/devlog/1849190/-magic-cleanup-poll-results-are-in",
+   "date": "2026-12-10T18:21:10+00:00",
+   "summary": "Thank you all so much for voting! It was a really close race between two locations. ⛏️ Abandoned Mine (Cave) is coming in the next update! ⛪ Church will arrive in a future update, so it's defini..."
+  },
+  {
+   "source": "patreon",
+   "project": "Patreon",
+   "title": "🗳️ Magic Cleanup: Poll Results Are In!",
+   "link": "https://www.patreon.com/ruslanharu/posts/magic-cleanup-in-177853333",
+   "date": "2026-12-10T17:40:39.000+00:00",
+   "summary": ""
+  },
+  {
+   "source": "itch",
+   "project": "Magic Cleanup",
+   "title": "Vote for the next location! ⛏️⛽⛪",
+   "link": "https://ruslanharu.itch.io/magic-cleanup/devlog/1836074/vote-for-the-next-location-",
+   "date": "2026-12-06T06:18:29+00:00",
+   "summary": "Vote for the next location! 🗳️ Hi everyone, and thank you for playing Magic Cleanup 0.1.0! 💜 It's time to pick the next location , and I want you to decide. The portal can take you between wor..."
+  },
+  {
    "source": "patreon",
    "project": "Patreon",
    "title": "🗳️ Vote: where should the portal take you next?",
@@ -16,6 +40,14 @@ const NEWS = {
    "link": "https://www.patreon.com/ruslanharu/posts/magic-cleanup-v0-177339365",
    "date": "2026-12-05T14:34:14.000+00:00",
    "summary": ""
+  },
+  {
+   "source": "itch",
+   "project": "Magic Cleanup",
+   "title": "Magic Cleanup 0.1.0 is out ✦",
+   "link": "https://ruslanharu.itch.io/magic-cleanup/devlog/1834129/magic-cleanup-010-is-out-",
+   "date": "2026-12-05T14:24:13+00:00",
+   "summary": "The portal is open. Magic Cleanup — an adult first-person cleaning game with card collecting and a slow-burn romance — is now free to download on Windows and Linux . What's in 0.1.0 The hub — a..."
   },
   {
    "source": "patreon",
@@ -119,14 +151,6 @@ const NEWS = {
    "title": "🪞 Witch Room — Hide & Collect",
    "link": "https://www.patreon.com/ruslanharu/posts/witch-room-hide-166752028",
    "date": "2026-08-15T14:41:47.000+00:00",
-   "summary": ""
-  },
-  {
-   "source": "patreon",
-   "project": "Patreon",
-   "title": "...Jane's Fear...",
-   "link": "https://www.patreon.com/ruslanharu/posts/janes-fear-164655397",
-   "date": "2026-07-23T17:37:22.000+00:00",
    "summary": ""
   },
   {
