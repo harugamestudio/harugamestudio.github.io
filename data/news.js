@@ -2,6 +2,14 @@
 const NEWS = {
  "items": [
   {
+   "source": "patreon",
+   "project": "Patreon",
+   "title": "⛏️ Goblin Girls won! + a first look at the Abandoned Mine",
+   "link": "https://www.patreon.com/ruslanharu/posts/goblin-girls-won-179171647",
+   "date": "2026-12-23T18:05:59.000+00:00",
+   "summary": ""
+  },
+  {
    "source": "itch",
    "project": "Magic Cleanup",
    "title": "⛏️ The Abandoned Mine is in development + vote for its card collection!",
@@ -151,14 +159,6 @@ const NEWS = {
    "title": "🔥 GOREGASM 0.8 Test Build",
    "link": "https://www.patreon.com/ruslanharu/posts/goregasm-0-8-171324118",
    "date": "2026-10-03T16:33:19.000+00:00",
-   "summary": ""
-  },
-  {
-   "source": "patreon",
-   "project": "Patreon",
-   "title": "👻 Horror Game Mode — Costumes",
-   "link": "https://www.patreon.com/ruslanharu/posts/horror-game-mode-167366631",
-   "date": "2026-08-22T08:53:29.000+00:00",
    "summary": ""
   },
   {
