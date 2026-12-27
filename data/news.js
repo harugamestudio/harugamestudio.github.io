@@ -2,6 +2,22 @@
 const NEWS = {
  "items": [
   {
+   "source": "itch",
+   "project": "Magic Cleanup",
+   "title": "Magic Cleanup v0.2.0: early build for patrons ⛏️✨",
+   "link": "https://ruslanharu.itch.io/magic-cleanup/devlog/1919187/magic-cleanup-v020-early-build-for-patrons-",
+   "date": "2026-12-27T09:19:38+00:00",
+   "summary": "Hi everyone! Version 0.2.0 is ready, and you're getting it before anyone else. The download is attached below 👇 PATREON POST 🆕 What's new ⛏️ New location: the Abandoned Mine Dark tunnels, ol..."
+  },
+  {
+   "source": "patreon",
+   "project": "Patreon",
+   "title": "Magic Cleanup v0.2.0: early build for patrons ⛏️✨",
+   "link": "https://www.patreon.com/ruslanharu/posts/magic-cleanup-v0-179507793",
+   "date": "2026-12-27T09:14:13.000+00:00",
+   "summary": ""
+  },
+  {
    "source": "patreon",
    "project": "Patreon",
    "title": "⛏️ Goblin Girls won! + a first look at the Abandoned Mine",
@@ -151,14 +167,6 @@ const NEWS = {
    "title": "A New Chapter Is Coming! 🌿",
    "link": "https://www.patreon.com/ruslanharu/posts/new-chapter-is-174208887",
    "date": "2026-11-02T21:58:52.000+00:00",
-   "summary": ""
-  },
-  {
-   "source": "patreon",
-   "project": "Patreon",
-   "title": "🔥 GOREGASM 0.8 Test Build",
-   "link": "https://www.patreon.com/ruslanharu/posts/goregasm-0-8-171324118",
-   "date": "2026-10-03T16:33:19.000+00:00",
    "summary": ""
   },
   {
