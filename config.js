@@ -246,7 +246,7 @@ const PROJECTS = [
     cover: "assets/covers/magic-cleanup.jpg",
     status: "Early Access",
     age: "SFW/NSFW",
-    version: "v0.1.0",
+    version: "v0.2.0",
     description: "Cozy gothic first-person cleaning game with card collecting and a slow-burn romance with a spirit who never leaves. Switchable SFW / NSFW modes.",
     tags: ["Cozy", "Dating Sim", "Cards"],
     downloads: [
