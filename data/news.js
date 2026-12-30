@@ -2,6 +2,22 @@
 const NEWS = {
  "items": [
   {
+   "source": "patreon",
+   "project": "Patreon",
+   "title": "Magic Cleanup v0.2.0 is out: the Abandoned Mine ⛏️✨",
+   "link": "https://www.patreon.com/ruslanharu/posts/magic-cleanup-v0-179867687",
+   "date": "2026-12-30T17:25:54.000+00:00",
+   "summary": ""
+  },
+  {
+   "source": "itch",
+   "project": "Magic Cleanup",
+   "title": "Magic Cleanup v0.2.0 is out: the Abandoned Mine ⛏️✨",
+   "link": "https://ruslanharu.itch.io/magic-cleanup/devlog/1939907/magic-cleanup-v020-is-out-the-abandoned-mine-",
+   "date": "2026-12-30T17:23:31+00:00",
+   "summary": "📥 Download on itch.io (Windows & Linux): https://ruslanharu.itch.io/magic-cleanup 🌐 Official website: https://harugamestudio.github.io Hi everyone, and Merry Christmas and Happy New Year! 🎄..."
+  },
+  {
    "source": "itch",
    "project": "Magic Cleanup",
    "title": "Magic Cleanup v0.2.0: early build for patrons ⛏️✨",
@@ -159,14 +175,6 @@ const NEWS = {
    "title": "Meet my new project ✨",
    "link": "https://www.patreon.com/ruslanharu/posts/meet-my-new-175305938",
    "date": "2026-11-14T11:43:16.000+00:00",
-   "summary": ""
-  },
-  {
-   "source": "patreon",
-   "project": "Patreon",
-   "title": "A New Chapter Is Coming! 🌿",
-   "link": "https://www.patreon.com/ruslanharu/posts/new-chapter-is-174208887",
-   "date": "2026-11-02T21:58:52.000+00:00",
    "summary": ""
   },
   {
