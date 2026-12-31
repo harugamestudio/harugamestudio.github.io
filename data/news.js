@@ -2,6 +2,22 @@
 const NEWS = {
  "items": [
   {
+   "source": "itch",
+   "project": "Magic Cleanup",
+   "title": "💜 A small request from the developer",
+   "link": "https://ruslanharu.itch.io/magic-cleanup/devlog/1943338/-a-small-request-from-the-developer",
+   "date": "2026-12-31T07:31:25+00:00",
+   "summary": "Hi everyone! I'm RuslanHaru, and I'm making Magic Cleanup alone. Over the past weeks I've released two versions, added a new location, a new card collection, 6 languages and a lot of fixes. But…"
+  },
+  {
+   "source": "patreon",
+   "project": "Patreon",
+   "title": "💜 A small request from the developer",
+   "link": "https://www.patreon.com/ruslanharu/posts/small-request-179936321",
+   "date": "2026-12-31T07:29:55.000+00:00",
+   "summary": ""
+  },
+  {
    "source": "patreon",
    "project": "Patreon",
    "title": "Magic Cleanup v0.2.0 is out: the Abandoned Mine ⛏️✨",
@@ -167,14 +183,6 @@ const NEWS = {
    "title": "🔥 GOREGASM R.1.0",
    "link": "https://www.patreon.com/ruslanharu/posts/goregasm-r-1-0-175517969",
    "date": "2026-11-16T18:17:17.000+00:00",
-   "summary": ""
-  },
-  {
-   "source": "patreon",
-   "project": "Patreon",
-   "title": "Meet my new project ✨",
-   "link": "https://www.patreon.com/ruslanharu/posts/meet-my-new-175305938",
-   "date": "2026-11-14T11:43:16.000+00:00",
    "summary": ""
   },
   {
