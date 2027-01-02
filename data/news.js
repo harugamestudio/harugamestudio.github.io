@@ -2,6 +2,14 @@
 const NEWS = {
  "items": [
   {
+   "source": "patreon",
+   "project": "Patreon",
+   "title": "What's coming in Magic Cleanup 0.3.0 👀",
+   "link": "https://www.patreon.com/ruslanharu/posts/whats-coming-in-180137174",
+   "date": "2027-01-02T02:21:56.000+00:00",
+   "summary": ""
+  },
+  {
    "source": "itch",
    "project": "Magic Cleanup",
    "title": "💜 A small request from the developer",
@@ -176,14 +184,6 @@ const NEWS = {
    "link": "https://ruslanharu.itch.io/goregasm/devlog/1784668/-goregasm-r10",
    "date": "2026-11-16T18:56:43+00:00",
    "summary": "I think it's time to call GOREGASM a finished project. Of course, there may still be bugs, missing features, or things that some of you would like to see added or changed. But the project has grown…"
-  },
-  {
-   "source": "patreon",
-   "project": "Patreon",
-   "title": "🔥 GOREGASM R.1.0",
-   "link": "https://www.patreon.com/ruslanharu/posts/goregasm-r-1-0-175517969",
-   "date": "2026-11-16T18:17:17.000+00:00",
-   "summary": ""
   },
   {
    "source": "itch",
